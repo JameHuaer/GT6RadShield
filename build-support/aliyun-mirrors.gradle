@@ -1,0 +1,25 @@
+// 国内网络修复：为 Maven Central / Gradle Plugin Portal 前置阿里云镜像。
+// 安装位置：%USERPROFILE%\.gradle\init.d\aliyun-mirrors.gradle（全局生效）
+// 只前置镜像仓库；项目自带仓库（GTNH maven、jitpack）不受影响。
+allprojects {
+    buildscript {
+        repositories {
+            maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+            maven { url 'https://maven.aliyun.com/repository/public' }
+        }
+    }
+    repositories {
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+    }
+}
+settingsEvaluated { settings ->
+    settings.pluginManagement {
+        repositories {
+            maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+            maven { url 'https://maven.aliyun.com/repository/public' }
+            gradlePluginPortal()
+            mavenCentral()
+        }
+    }
+}

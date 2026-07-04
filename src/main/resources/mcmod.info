@@ -1,0 +1,10 @@
+[{
+  "modid": "gt6radshield",
+  "name": "GT6 Radiation Shielding",
+  "description": "Implements the radiation shielding raycast that GregTech 6 left as a TODO. Lead walls, water and earth now actually attenuate reactor radiation (exponential half-value-layer model based on material density). Build your reactor next to your base - inside a proper containment building.",
+  "version": "0.3.2",
+  "mcversion": "1.7.10",
+  "url": "https://github.com/JameHuaer/GT6RadShield",
+  "authorList": ["JameHuaer"],
+  "dependencies": ["gregtech"]
+}]
